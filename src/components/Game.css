@@ -1,0 +1,61 @@
+.game-container {
+  justify-items: center;
+  height: 750px;
+  width: 600px;
+  align-content: center;
+  border: 2px solid white;
+  border-radius: 15px;
+  box-shadow: 2px 2px 15px 2px teal;
+  align-content: start;
+  justify-self: center;
+  margin-top: 5%;
+}
+
+.options-container {
+  display: flex;
+  flex-direction: column;
+  margin-top: 25px;
+}
+
+.option-button {
+  font-size: 20px;
+  text-align: left;
+  padding: 15px;
+  margin: 5px;
+  width: 300px;
+  border-radius: 15px;
+  border: none;
+  background-color: rgb(64, 64, 64);
+}
+
+.option-button:hover {
+  box-shadow: 2px 2px 15px 2px teal;
+}
+
+.option-button.correct-option {
+  background-color: teal;
+}
+
+.score-container {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+}
+
+.score {
+  font-size: 20px;
+  padding: 10px;
+  border-radius: 15px;
+  margin-bottom: 0;
+}
+
+.score.correct {
+  background-color: rgb(2, 124, 76);
+  font-size: 30px;
+}
+
+.score.incorrect {
+  background-color: rgb(174, 2, 2);
+  font-size: 30px;
+}
